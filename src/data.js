@@ -47,6 +47,28 @@ export const TIPOS = ['Todos', 'Landing page', 'Aplicação web']
 
 export const PROJETOS = [
   {
+    slug: 'euquemevejo',
+    nome: 'Eu Que Me Vejo',
+    tipo: 'Aplicação web',
+    cliente: 'Socorro Silveira, psicóloga clínica',
+    local: 'Fortaleza, CE',
+    ano: 2026,
+    resumo: 'Diário entre sessões de terapia, inspirado na ACT: o paciente observa o que sente e leva um relatório para a sessão.',
+    desafio: 'Transformar um formulário simples num app de cuidado que o paciente queira abrir no dia a dia — sem login e sem que nenhum dado saia do celular, de acordo com a LGPD.',
+    entregas: [
+      'Registro passo a passo em duas etapas, observar e compromisso, com emoções e intensidade antes e depois',
+      'Histórico com filtros e painel de padrões com gráficos ao longo do tempo',
+      'Relatório em PDF com a marca da psicóloga, enviado por e-mail ou WhatsApp direto do app',
+      'App instalável na tela inicial (PWA), com instruções para cada aparelho, tema escuro e página da psicóloga',
+    ],
+    stack: ['HTML', 'CSS', 'JavaScript', 'PWA', 'jsPDF', 'Vercel'],
+    paleta: ['#faf7f1', '#155870', '#47a5af', '#6f9269'],
+    fontes: 'Lora · Figtree',
+    cor: '#155870',
+    fundo: '#faf7f1',
+    url: 'https://euquemevejo.vercel.app',
+  },
+  {
     slug: 'mahut',
     nome: 'Mahut Arquitetura',
     tipo: 'Landing page',
