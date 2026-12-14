@@ -83,7 +83,7 @@ function Contato() {
         <h2 className="text-3xl font-semibold tracking-tight">Contato</h2>
         <div>
           <p className="max-w-2xl text-2xl leading-snug font-medium">
-            Estou aberto a vagas de desenvolvedor full-stack e a projetos freelance.
+            Estou aberto a estágio em automação de sistemas e a projetos freelance.
           </p>
           {PERFIL.whatsapp && (
             <a

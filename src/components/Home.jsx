@@ -8,18 +8,19 @@ import Reveal from './Reveal.jsx'
 const ETAPAS = [
   ['Escuta', 'Conversa sobre o negócio, o público e o que o site precisa resolver: agendar, vender, receber pedidos.'],
   ['Identidade', 'Cores, fontes e elementos visuais tirados da própria marca.'],
-  ['Construção', 'Site rápido, responsivo e com os botões certos: WhatsApp, agenda, catálogo.'],
+  ['Construção', 'Site ou app rápido e responsivo, com automações onde elas poupam trabalho: pedido pronto no WhatsApp, relatórios em PDF, lembretes.'],
   ['No ar', 'Publicação com link próprio, ajustes finais e apoio depois da entrega.'],
 ]
 
 function Hero() {
-  const [a, b] = [PROJETOS.find((p) => p.slug === 'mahut'), PROJETOS[0]]
+  const a = PROJETOS.find((p) => p.slug === 'euquemevejo')
+  const b = a
   return (
     <section className="mx-auto grid max-w-5xl items-center gap-12 px-4 pt-16 pb-20 sm:px-6 md:grid-cols-[1.15fr_1fr] md:pt-24 md:pb-24">
       <div>
-        <p className="text-sm font-medium text-accent">Disponível para vagas e projetos freelance</p>
+        <p className="text-sm font-medium text-accent">Disponível para estágio em automação e projetos freelance</p>
         <h1 className="mt-4 text-[clamp(2rem,4.2vw,2.9rem)] leading-[1.1] font-semibold tracking-tight">
-          Pedro Acácio, desenvolvedor <span className="whitespace-nowrap">full-stack</span> em Fortaleza.
+          Transformo tarefas repetitivas em processos simples e confiáveis.
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{PERFIL.bio}</p>
         <div className="mt-8 flex flex-wrap gap-3">
@@ -143,6 +144,13 @@ function Sobre() {
             <a href={PERFIL.curriculo} download className="sublinhado mt-4 inline-block font-medium">
               Baixar currículo (PDF)
             </a>
+          </div>
+
+          <div>
+            <h3 className="font-semibold">IA aplicada</h3>
+            <ul className="mt-3 grid list-disc gap-1.5 pl-5 leading-relaxed text-muted marker:text-line">
+              {SOBRE.ia.map((t) => <li key={t}>{t}</li>)}
+            </ul>
           </div>
 
           <div>

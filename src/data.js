@@ -5,8 +5,8 @@
 
 export const PERFIL = {
   nome: 'Pedro Acácio',
-  titulo: 'Desenvolvedor Full-Stack',
-  bio: 'Estudo Ciência da Computação na UNIFOR e faço landing pages e web apps com React, JavaScript, Tailwind CSS e Firebase para clientes reais. Cuido de tudo, da identidade visual da marca até o site no ar.',
+  titulo: 'Automação, IA aplicada e desenvolvimento web',
+  bio: 'Sou Pedro Acácio, estudante do 5º semestre de Ciência da Computação na UNIFOR. Automatizo processos com IA e código e desenvolvo web apps em React e Firebase para clientes reais, como um app que gera relatórios em PDF e os envia por e-mail automaticamente.',
   cidade: 'Fortaleza, CE',
   github: 'https://github.com/pedro-acacio',
   curriculo: '/curriculo-pedro-acacio.pdf',
@@ -18,7 +18,13 @@ export const PERFIL = {
 
 // Seção "Sobre", espelhando o currículo.
 export const SOBRE = {
-  texto: 'Busco uma vaga de Desenvolvedor Full-Stack para contribuir com o produto de ponta a ponta, da interface ao banco de dados, com atenção a UX/UI. Hoje aprofundo Next.js, TypeScript e testes automatizados.',
+  texto: 'Busco estágio em Automação de Sistemas, para automatizar rotinas e integrar sistemas. Gosto de transformar tarefas repetitivas em processos simples e confiáveis, e uso IA no dia a dia de desenvolvimento, sempre revisando e validando o código gerado.',
+  ia: [
+    'Claude Code em projetos reais: plataformas web com Firebase (autenticação e banco de dados), design systems e landing pages, com revisão e validação do código gerado.',
+    'Fluxos de trabalho automatizados com IA (skills personalizadas) para tarefas recorrentes.',
+    'Claude Duet, ChatGPT e Gemini para pesquisa, depuração de código, documentação e apoio a fluxos de trabalho.',
+    'Engenharia de prompts: instruções claras, contexto e critérios de qualidade para obter resultados consistentes.',
+  ],
   formacao: [
     { titulo: 'Ciência da Computação', lugar: 'Universidade de Fortaleza (UNIFOR)', periodo: '2025-2028 · 5º semestre' },
     { titulo: 'Desenvolvimento Full-Stack', lugar: 'Digital College', periodo: '2026-2027' },
@@ -28,8 +34,8 @@ export const SOBRE = {
       titulo: 'Desenvolvedor Web Freelancer',
       periodo: '2026-atual',
       itens: [
+        'PWA para uso profissional de uma psicóloga que automatiza o registro em várias etapas, o relatório em PDF, o envio por e-mail e os lembretes em arquivo de calendário (.ics), com os dados guardados só no aparelho, seguindo a LGPD.',
         'Landing pages e web apps completos em React, Vite e Tailwind CSS para clientes locais, com rebranding visual completo quando a marca muda.',
-        'PWA para uso profissional de uma psicóloga: formulário em várias etapas, relatório em PDF enviado por e-mail e lembretes em arquivo de calendário (.ics), com os dados guardados só no aparelho, seguindo a LGPD.',
         'Plataforma bíblica interativa com Firebase (Firestore e Authentication), desenvolvida com apoio de IA (Claude Code) e revisão do código gerado.',
         'Sistemas de design do zero e animações customizadas em SVG.',
         'Ciclo completo de entrega: versionamento com Git/GitHub e deploy em produção na Vercel e no GitHub Pages.',
@@ -37,9 +43,9 @@ export const SOBRE = {
     },
   ],
   competencias: [
-    'React', 'Vite', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Firebase', 'PWA',
-    'Git & GitHub', 'Java · POO', 'Automação de processos', 'Claude Code e engenharia de prompts',
-    'UX/UI e design systems', 'LGPD em dados locais', 'Excel e Google Sheets',
+    'Automação de processos', 'Integração de sistemas', 'Claude Code', 'Engenharia de prompts',
+    'Excel e Google Sheets', 'Arduino e ESP32 (noções)', 'React', 'Vite', 'JavaScript (ES6+)', 'HTML5', 'CSS3',
+    'Tailwind CSS', 'Firebase', 'PWA', 'Git & GitHub', 'Java · POO', 'LGPD em dados locais',
   ],
   idiomas: 'Inglês intermediário (leitura de documentação técnica)',
 }
