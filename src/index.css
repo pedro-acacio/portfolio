@@ -1,9 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Instrument Serif", Georgia, serif;
-  --font-sans: "Manrope", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-sans: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
 
   --color-bg: var(--bg);
   --color-surface: var(--surface);
@@ -23,7 +22,6 @@
   --line: #272b20;
   --accent: #8f9d63;
   --on-accent: #0e100c;
-  --glow: rgba(143, 157, 99, 0.11);
   color-scheme: dark;
 }
 
@@ -35,7 +33,6 @@
   --line: #dad9cc;
   --accent: #4b5320;
   --on-accent: #f1f0e8;
-  --glow: rgba(75, 83, 32, 0.08);
   color-scheme: light;
 }
 
@@ -57,15 +54,24 @@ body {
 
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition: opacity 0.5s ease;
 }
 .reveal.is-visible {
   opacity: 1;
-  transform: none;
+}
+
+a.sublinhado {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: var(--line);
+  transition: text-decoration-color 0.2s;
+}
+a.sublinhado:hover {
+  text-decoration-color: currentColor;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal { opacity: 1; transition: none; }
 }

@@ -6,7 +6,7 @@
 export const PERFIL = {
   nome: 'Pedro Acácio',
   titulo: 'Desenvolvedor Full-Stack',
-  bio: 'Desenvolvedor full-stack e estudante de Ciência da Computação na UNIFOR. Crio landing pages e web apps com React, JavaScript, Tailwind CSS e Firebase para clientes reais e cuido de tudo, da identidade visual da marca até o site no ar.',
+  bio: 'Estudo Ciência da Computação na UNIFOR e faço landing pages e web apps com React, JavaScript, Tailwind CSS e Firebase para clientes reais. Cuido de tudo, da identidade visual da marca até o site no ar.',
   cidade: 'Fortaleza, CE',
   github: 'https://github.com/pedro-acacio',
   curriculo: '/curriculo-pedro-acacio.pdf',
