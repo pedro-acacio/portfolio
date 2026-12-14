@@ -14,7 +14,6 @@ export const PERFIL = {
   email: 'pedroacaciodesouzaneto@gmail.com',
   whatsapp: 'https://wa.me/5585996039656',
   linkedin: 'https://www.linkedin.com/in/pedro-ac%C3%A1cio-721004316/',
-  instagram: 'https://www.instagram.com/paneto__/',
 }
 
 // Seção "Sobre", espelhando o currículo.

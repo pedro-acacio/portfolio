@@ -75,7 +75,6 @@ function BotaoEmail() {
 function Contato() {
   const links = [
     PERFIL.linkedin && ['LinkedIn', PERFIL.linkedin],
-    PERFIL.instagram && ['Instagram', PERFIL.instagram],
     ['GitHub', PERFIL.github],
   ].filter(Boolean)
   return (

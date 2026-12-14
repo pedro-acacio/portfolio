@@ -27,5 +27,5 @@ The grid, filters and project page are generated automatically.
 
 ## Contact
 
-Fill in `email`, `whatsapp`, `linkedin` and `instagram` in `PERFIL` (`src/data.js`) for the
+Fill in `email`, `whatsapp` and `linkedin` in `PERFIL` (`src/data.js`) for the
 buttons to appear in the contact section; empty fields stay hidden.
