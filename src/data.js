@@ -20,26 +20,28 @@ export const PERFIL = {
 export const SOBRE = {
   texto: 'Busco uma vaga de Desenvolvedor Full-Stack para contribuir com o produto de ponta a ponta, da interface ao banco de dados, com atenção a UX/UI. Hoje aprofundo Next.js, TypeScript e testes automatizados.',
   formacao: [
-    { titulo: 'Ciência da Computação', lugar: 'Universidade de Fortaleza (UNIFOR)', periodo: '2025-2028 · 4º semestre' },
-    { titulo: 'Desenvolvimento Full-Stack', lugar: 'Digital College', periodo: 'Em andamento' },
+    { titulo: 'Ciência da Computação', lugar: 'Universidade de Fortaleza (UNIFOR)', periodo: '2025-2028 · 5º semestre' },
+    { titulo: 'Desenvolvimento Full-Stack', lugar: 'Digital College', periodo: '2026-2027' },
   ],
   experiencia: [
     {
       titulo: 'Desenvolvedor Web Freelancer',
-      periodo: '2024-atual',
+      periodo: '2026-atual',
       itens: [
-        'Landing pages e web apps em React e Tailwind CSS para clientes locais: loja de discos, bar, barbearia, escritório de arquitetura e cafeteria.',
-        'Sistemas de design do zero: identidade de marca, fundamentos de CSS e componentes reutilizáveis.',
-        'Firebase (Firestore e Authentication) como backend em projetos web e mobile, incluindo um PWA com formulário em etapas e relatórios automáticos.',
-        'Versionamento com Git/GitHub e deploy em produção na Vercel e no GitHub Pages.',
+        'Landing pages e web apps completos em React, Vite e Tailwind CSS para clientes locais, com rebranding visual completo quando a marca muda.',
+        'PWA para uso profissional de uma psicóloga: formulário em várias etapas, relatório em PDF enviado por e-mail e lembretes em arquivo de calendário (.ics), com os dados guardados só no aparelho, seguindo a LGPD.',
+        'Plataforma bíblica interativa com Firebase (Firestore e Authentication), desenvolvida com apoio de IA (Claude Code) e revisão do código gerado.',
+        'Sistemas de design do zero e animações customizadas em SVG.',
+        'Ciclo completo de entrega: versionamento com Git/GitHub e deploy em produção na Vercel e no GitHub Pages.',
       ],
     },
   ],
   competencias: [
-    'React', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Firebase', 'PWA',
-    'Git & GitHub', 'Java · POO', 'UX/UI e design systems', 'Responsividade',
+    'React', 'Vite', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Firebase', 'PWA',
+    'Git & GitHub', 'Java · POO', 'Automação de processos', 'Claude Code e engenharia de prompts',
+    'UX/UI e design systems', 'LGPD em dados locais', 'Excel e Google Sheets',
   ],
-  idiomas: 'Inglês intermediário',
+  idiomas: 'Inglês intermediário (leitura de documentação técnica)',
 }
 
 export const TIPOS = ['Todos', 'Landing page', 'Aplicação web']
