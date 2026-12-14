@@ -1,4 +1,4 @@
-# Portfolio — Pedro Acácio
+# Portfolio · Pedro Acácio
 
 Portfolio and résumé, featuring the projects built so far: Eu Que Me Vejo, Mahut Arquitetura, Hifive Discos & Bar,
 Amora · Papelaria Afetiva, FJ Barbearia, Blu Cookies Box, NestWise and Volver.
@@ -7,7 +7,7 @@ Amora · Papelaria Afetiva, FJ Barbearia, Blu Cookies Box, NestWise and Volver.
 
 - [Vite](https://vite.dev/) + [React](https://react.dev/) + [Tailwind CSS v4](https://tailwindcss.com/)
 - [lucide-react](https://lucide.dev/) for icons
-- Hash-based routing (`#/projeto/<slug>`) — works on any static hosting
+- Hash-based routing (`#/projeto/<slug>`), so it works on any static hosting
 
 ## Running locally
 
@@ -28,4 +28,4 @@ The grid, filters and project page are generated automatically.
 ## Contact
 
 Fill in `email`, `whatsapp`, `linkedin` and `instagram` in `PERFIL` (`src/data.js`) for the
-buttons to appear in the contact section — empty fields stay hidden.
+buttons to appear in the contact section; empty fields stay hidden.

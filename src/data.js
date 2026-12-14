@@ -6,7 +6,7 @@
 export const PERFIL = {
   nome: 'Pedro Acácio',
   titulo: 'Desenvolvedor Full-Stack',
-  bio: 'Desenvolvedor full-stack e estudante de Ciência da Computação na UNIFOR. Crio landing pages e web apps com React, JavaScript, Tailwind CSS e Firebase para clientes reais — da identidade visual da marca até o site no ar.',
+  bio: 'Desenvolvedor full-stack e estudante de Ciência da Computação na UNIFOR. Crio landing pages e web apps com React, JavaScript, Tailwind CSS e Firebase para clientes reais e cuido de tudo, da identidade visual da marca até o site no ar.',
   cidade: 'Fortaleza, CE',
   github: 'https://github.com/pedro-acacio',
   curriculo: '/curriculo-pedro-acacio.pdf',
@@ -21,13 +21,13 @@ export const PERFIL = {
 export const SOBRE = {
   texto: 'Busco uma vaga de Desenvolvedor Full-Stack para contribuir com o produto de ponta a ponta, da interface ao banco de dados, com atenção a UX/UI. Hoje aprofundo Next.js, TypeScript e testes automatizados.',
   formacao: [
-    { titulo: 'Ciência da Computação', lugar: 'Universidade de Fortaleza (UNIFOR)', periodo: '2025–2028 · 4º semestre' },
+    { titulo: 'Ciência da Computação', lugar: 'Universidade de Fortaleza (UNIFOR)', periodo: '2025-2028 · 4º semestre' },
     { titulo: 'Desenvolvimento Full-Stack', lugar: 'Digital College', periodo: 'Em andamento' },
   ],
   experiencia: [
     {
       titulo: 'Desenvolvedor Web Freelancer',
-      periodo: '2024–atual',
+      periodo: '2024-atual',
       itens: [
         'Landing pages e web apps em React e Tailwind CSS para clientes locais: loja de discos, bar, barbearia, escritório de arquitetura e cafeteria.',
         'Sistemas de design do zero: identidade de marca, fundamentos de CSS e componentes reutilizáveis.',
@@ -54,7 +54,7 @@ export const PROJETOS = [
     local: 'Fortaleza, CE',
     ano: 2026,
     resumo: 'Diário entre sessões de terapia, inspirado na ACT: o paciente observa o que sente e leva um relatório para a sessão.',
-    desafio: 'Transformar um formulário simples num app de cuidado que o paciente queira abrir no dia a dia — sem login e sem que nenhum dado saia do celular, de acordo com a LGPD.',
+    desafio: 'Transformar um formulário simples num app de cuidado que o paciente queira abrir no dia a dia, sem login e sem que nenhum dado saia do celular, de acordo com a LGPD.',
     entregas: [
       'Registro passo a passo em duas etapas, observar e compromisso, com emoções e intensidade antes e depois',
       'Histórico com filtros e painel de padrões com gráficos ao longo do tempo',
@@ -76,7 +76,7 @@ export const PROJETOS = [
     local: 'Fortaleza, CE',
     ano: 2026,
     resumo: 'Site institucional de um escritório de arquitetura e interiores focado em neuroarquitetura e biofilia.',
-    desafio: 'Traduzir um manual de marca sofisticado em uma página que transmitisse calma e atemporalidade — e que transformasse visitantes em pedidos de proposta qualificados.',
+    desafio: 'Traduzir um manual de marca sofisticado em uma página que transmitisse calma e atemporalidade e que trouxesse pedidos de proposta qualificados.',
     entregas: [
       'Identidade aplicada a partir do manual da marca: paleta terrosa, tipografia serifada e a logo animada na seção de conceito',
       'Portfólio de projetos com renders reais do escritório',
@@ -97,11 +97,11 @@ export const PROJETOS = [
     cliente: 'Loja de discos de vinil e bar',
     local: 'Meireles, Fortaleza, CE',
     ano: 2026,
-    resumo: 'Loja de vinil de dia, bar com discotecagem à noite — uma página com a cara de um lado A.',
+    resumo: 'Loja de vinil de dia e bar com discotecagem à noite, numa página com a cara de um lado A.',
     desafio: 'Um negócio com duas personalidades precisava de um site só, que levasse tanto ao catálogo online quanto ao balcão do bar.',
     entregas: [
       'Paleta extraída da logo real: só creme e preto, como a identidade da casa',
-      'Disco de vinil interativo no topo — toque para tocar',
+      'Disco de vinil interativo no topo: toque para tocar',
       'Modo claro/escuro automático, seguindo o sistema do visitante',
       'Seções organizadas como faixas de um disco, com catálogo, galeria, localização e links',
     ],
@@ -141,7 +141,7 @@ export const PROJETOS = [
     cliente: 'Barbearia tradicional com duas unidades',
     local: 'Monte Castelo, Fortaleza, CE',
     ano: 2026,
-    resumo: 'Corte, barba e cuidado masculino — com agendamento a um toque de distância.',
+    resumo: 'Corte, barba e cuidado masculino, com agendamento online em um toque.',
     desafio: 'Uma barbearia nota 5,0 no Trinks precisava de uma vitrine à altura, que levasse o cliente direto à agenda.',
     entregas: [
       'Visual escuro com dourado e o poste de barbeiro como assinatura',
@@ -163,7 +163,7 @@ export const PROJETOS = [
     cliente: 'Loja de cookies artesanais',
     local: 'Fortaleza | Mossoró',
     ano: 2026,
-    resumo: 'Cardápio, carrinho e pedido pronto no WhatsApp — o cookie que vai mudar a química do seu cérebro.',
+    resumo: 'Cardápio, carrinho e pedido pronto no WhatsApp para a loja do cookie "que vai mudar a química do seu cérebro".',
     desafio: 'Uma loja que vendia pelo Instagram precisava receber pedidos organizados, sem pagar taxa de app de delivery e sem sair do WhatsApp que já usava.',
     entregas: [
       'Carrinho em etapas que monta a mensagem do pedido com itens, subtotal, entrega e contato',
@@ -214,8 +214,8 @@ export const PROJETOS = [
       'Os 66 livros da Bíblia e trilhas temáticas em lições curtas, com widgets animados e arte de domínio público de museus',
       'Assinatura Premium com Stripe (cartão e Pix), webhook e conteúdo pago liberado só pelo servidor',
       'Contas com Firebase, diário com rascunho automático e fila para o que foi salvo sem internet, favoritos e versículo do dia',
-      'Camada mobile instalável (PWA) com gestos e animações de mola, menu Ctrl+K e revisão de segurança e acessibilidade',
-      'Identidade visual própria e mais de 600 versões publicadas',
+      'Versão para celular instalável (PWA), com gestos e animações de mola, e menu de atalhos Ctrl+K no computador',
+      'Identidade visual própria, revisões de segurança e acessibilidade e mais de 600 versões publicadas',
     ],
     stack: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Stripe', 'Vercel'],
     paleta: ['#12162a', '#1b2140', '#d9a441', '#e9e4d8'],

@@ -6,8 +6,8 @@ import { BrowserFrame, PhoneFrame } from './Frames.jsx'
 import Reveal from './Reveal.jsx'
 
 const ETAPAS = [
-  ['01', 'Escuta', 'Conversa sobre o negócio, o público e o que o site precisa resolver — agendar, vender, receber pedidos.'],
-  ['02', 'Identidade', 'Cores, fontes e elementos visuais tirados da própria marca, não de um template.'],
+  ['01', 'Escuta', 'Conversa sobre o negócio, o público e o que o site precisa resolver: agendar, vender, receber pedidos.'],
+  ['02', 'Identidade', 'Cores, fontes e elementos visuais tirados da própria marca.'],
   ['03', 'Construção', 'Site rápido, responsivo e com os botões certos: WhatsApp, agenda, catálogo.'],
   ['04', 'No ar', 'Publicação com link próprio, ajustes finais e apoio depois da entrega.'],
 ]
@@ -30,7 +30,7 @@ function Hero() {
       <section className="mx-auto max-w-6xl px-4 pt-16 pb-20 sm:px-6 md:pt-24 md:pb-28">
         <Reveal>
           <p className="font-mono text-xs tracking-[0.2em] text-muted uppercase">
-            {PERFIL.nome} — {PERFIL.titulo} · {PERFIL.cidade}
+            {PERFIL.nome} · {PERFIL.titulo} · {PERFIL.cidade}
           </p>
         </Reveal>
         <Reveal delay={80}>
