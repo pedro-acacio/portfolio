@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Moon, Sun } from 'lucide-react'
+import { ArrowUpRight, Moon, Sun } from 'lucide-react'
 import { PERFIL } from './data.js'
 import { useHashRoute } from './lib.js'
 import Home from './components/Home.jsx'
@@ -74,7 +74,6 @@ function BotaoEmail() {
 
 function Contato() {
   const links = [
-    PERFIL.whatsapp && ['WhatsApp', PERFIL.whatsapp],
     PERFIL.linkedin && ['LinkedIn', PERFIL.linkedin],
     PERFIL.instagram && ['Instagram', PERFIL.instagram],
     ['GitHub', PERFIL.github],
@@ -82,11 +81,21 @@ function Contato() {
   return (
     <section id="contato" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto grid max-w-5xl gap-10 px-4 py-16 sm:px-6 md:grid-cols-[1fr_2fr] md:py-20">
-        <h2 className="text-2xl font-semibold">Contato</h2>
+        <h2 className="text-3xl font-semibold tracking-tight">Contato</h2>
         <div>
-          <p className="max-w-2xl text-lg leading-relaxed">
+          <p className="max-w-2xl text-2xl leading-snug font-medium">
             Estou aberto a vagas de desenvolvedor full-stack e a projetos freelance.
           </p>
+          {PERFIL.whatsapp && (
+            <a
+              href={PERFIL.whatsapp}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-6 inline-flex items-center gap-2 rounded-md bg-accent px-5 py-2.5 font-medium text-on-accent transition hover:brightness-110"
+            >
+              Falar no WhatsApp <ArrowUpRight className="size-4" />
+            </a>
+          )}
           {PERFIL.email && (
             <p className="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <a href={`mailto:${PERFIL.email}`} className="sublinhado font-medium">{PERFIL.email}</a>

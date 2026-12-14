@@ -79,12 +79,12 @@ export default function Projeto({ slug }) {
         </dl>
 
         <div className="grid gap-12 border-b border-line py-12 md:grid-cols-[1fr_2fr] md:gap-16">
-          <h2 className="text-2xl font-semibold">O desafio</h2>
+          <h2 className="text-3xl font-semibold tracking-tight">O desafio</h2>
           <p className="max-w-2xl text-lg leading-relaxed">{p.desafio}</p>
         </div>
 
         <div className="grid gap-12 border-b border-line py-12 md:grid-cols-[1fr_2fr] md:gap-16">
-          <h2 className="text-2xl font-semibold">O que foi feito</h2>
+          <h2 className="text-3xl font-semibold tracking-tight">O que foi feito</h2>
           <ul className="grid max-w-2xl list-disc gap-2.5 pl-5 leading-relaxed text-muted marker:text-line">
             {p.entregas.map((e) => (
               <li key={e}>{e}</li>
@@ -93,7 +93,7 @@ export default function Projeto({ slug }) {
         </div>
 
         <div className="grid gap-12 py-12 md:grid-cols-[1fr_2fr] md:gap-16">
-          <h2 className="text-2xl font-semibold">Identidade</h2>
+          <h2 className="text-3xl font-semibold tracking-tight">Identidade</h2>
           <div>
             <p className="text-muted">Fontes: {p.fontes.split(' · ').join(', ')}</p>
             <div className="mt-5 flex flex-wrap gap-4">
