@@ -1,7 +1,7 @@
 # Portfolio — Pedro Acácio
 
-Portfolio and résumé, featuring the projects built so far: Mahut Arquitetura, Hifive Discos & Bar,
-Amor à Palavra, FJ Barbearia, Blu Cookies Box, NestWise and Volver.
+Portfolio and résumé, featuring the projects built so far: Eu Que Me Vejo, Mahut Arquitetura, Hifive Discos & Bar,
+Amora · Papelaria Afetiva, FJ Barbearia, Blu Cookies Box, NestWise and Volver.
 
 ## Stack
 
